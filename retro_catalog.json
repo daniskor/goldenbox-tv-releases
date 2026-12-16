@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "title": "GOLDENBOX RETRO HUB",
+  "emulators": [
+    {
+      "id": "retroarch",
+      "name": "RetroArch (NES / SNES / Sega / GBA / PS1)",
+      "pkg": "com.retroarch.ra32",
+      "desc": "Emulator serba bisa untuk semua konsol retro + Content Downloader bawaan",
+      "size": "140 MB",
+      "url": "https://buildbot.libretro.com/stable/1.20.0/android/RetroArch_ra32.apk"
+    },
+    {
+      "id": "ppsspp",
+      "name": "PPSSPP (Emulator PSP HD)",
+      "pkg": "org.ppsspp.ppsspp",
+      "desc": "Emulator PSP ringan & lancar untuk HG680P (support stik USB & Bluetooth)",
+      "size": "38 MB",
+      "url": "https://www.ppsspp.org/files/1_18_1/ppsspp.apk"
+    }
+  ],
+  "games": [
+    {
+      "id": "alter_ego_nes",
+      "name": "Alter Ego",
+      "console": "NES",
+      "emu": "retroarch",
+      "file": "Alter_Ego.nes",
+      "size": "40 KB",
+      "desc": "Puzzle platformer retro klasik seru (100% Free Legal Homebrew)",
+      "url": "https://buildbot.libretro.com/assets/cores/Nintendo%20-%20Nintendo%20Entertainment%20System/Alter%20Ego.nes"
+    },
+    {
+      "id": "bobl_nes",
+      "name": "Bobl v1.1",
+      "console": "NES",
+      "emu": "retroarch",
+      "file": "Bobl_v1.1.nes",
+      "size": "128 KB",
+      "desc": "Petualangan Metroidvania klasik bergaya 8-bit",
+      "url": "https://buildbot.libretro.com/assets/cores/Nintendo%20-%20Nintendo%20Entertainment%20System/Bobl%20%28v1.1%29.nes"
+    },
+    {
+      "id": "chrono_knight_nes",
+      "name": "Chrono Knight",
+      "console": "NES",
+      "emu": "retroarch",
+      "file": "Chrono_Knight.nes",
+      "size": "256 KB",
+      "desc": "Action RPG klasik dengan grafis 8-bit tajam",
+      "url": "https://buildbot.libretro.com/assets/cores/Nintendo%20-%20Nintendo%20Entertainment%20System/Chrono%20Knight.nes"
+    },
+    {
+      "id": "nwarp_snes",
+      "name": "N-Warp Daisakusen",
+      "console": "SNES",
+      "emu": "retroarch",
+      "file": "N-Warp_Daisakusen.zip",
+      "size": "512 KB",
+      "desc": "Game tarung arena multiplayer 16-bit yang seru dimainkan bareng",
+      "url": "https://buildbot.libretro.com/assets/cores/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/N-Warp%20Daisakusen%20%28Europe%29.zip"
+    },
+    {
+      "id": "super_boss_snes",
+      "name": "Super Boss Gaiden",
+      "console": "SNES",
+      "emu": "retroarch",
+      "file": "Super_Boss_Gaiden.zip",
+      "size": "1.2 MB",
+      "desc": "Aksi Boss Rush 16-bit cepat & menantang",
+      "url": "https://buildbot.libretro.com/assets/cores/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Super%20Boss%20Gaiden%20%28Japan%29.zip"
+    },
+    {
+      "id": "break_egg_md",
+      "name": "Break An Egg",
+      "console": "SEGA",
+      "emu": "retroarch",
+      "file": "Break_An_Egg.md",
+      "size": "256 KB",
+      "desc": "Arcade klasik Sega Mega Drive / Genesis 60fps",
+      "url": "https://buildbot.libretro.com/assets/cores/Sega%20-%20Mega%20Drive%20-%20Genesis/Break%20An%20Egg.md"
+    },
+    {
+      "id": "doom_shareware",
+      "name": "DOOM (Classic Shareware)",
+      "console": "DOOM",
+      "emu": "retroarch",
+      "file": "Doom_Shareware.zip",
+      "size": "1.8 MB",
+      "desc": "Game FPS legendaris 90-an versi Shareware resmi",
+      "url": "https://buildbot.libretro.com/assets/cores/DOOM/Doom%20%28Shareware%29.zip"
+    },
+    {
+      "id": "cave_story",
+      "name": "Cave Story (En)",
+      "console": "RETRO",
+      "emu": "retroarch",
+      "file": "Cave_Story_En.zip",
+      "size": "1.1 MB",
+      "desc": "Game petualangan indie retro legendaris (NXEngine)",
+      "url": "https://buildbot.libretro.com/assets/cores/Cave%20Story/Cave%20Story%20(En).zip"
+    },
+    {
+      "id": "dinothawr",
+      "name": "Dinothawr",
+      "console": "RETRO",
+      "emu": "retroarch",
+      "file": "Dinothawr.zip",
+      "size": "2.4 MB",
+      "desc": "Puzzle petualangan dinosaurus 16-bit (Libretro)",
+      "url": "https://buildbot.libretro.com/assets/cores/Dinothawr/Dinothawr.zip"
+    }
+  ]
+}
